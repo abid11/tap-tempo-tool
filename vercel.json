@@ -1,0 +1,1 @@
+{"cleanUrls":true,"trailingSlash":false,"rewrites":[{"source":"/blog","destination":"/"},{"source":"/blog/:slug","destination":"/"},{"source":"/privacy","destination":"/"},{"source":"/about","destination":"/"},{"source":"/contact","destination":"/"}]}
