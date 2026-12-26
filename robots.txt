@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tap-tempo-tool.vercel.app/sitemap.xml
